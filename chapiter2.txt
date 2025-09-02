@@ -1,0 +1,16 @@
+Q 01: Que signifie GCC ? 
+
+Réponse : GCC est un logiciel libre capable de compiler divers langages de programmation, dont C, C++, Objective-C, Java, Ada, Fortran et Go. GCC est utilisé pour le développement de la plupart des logiciels libres.
+
+Q 02: OK, alors que signifie GNU ? 
+
+Réponse : GNU est un acronyme récursif qui signifie GNU's Not Unix (GNU N'est pas Unix), une façon de rendre hommage aux idées techniques d'Unix, tout en disant en même temps que GNU est quelque chose de différent. Techniquement, GNU est comme Unix.
+
+Q 03: C'est quoi le problème avec GCC, au fait ? 
+
+Réponse :GCC signale les erreurs qui empêchent la compilation de votre programme. Ces erreurs incluent des problèmes de syntaxe, des références à des variables non définies, ou des incompatibilités de type. GCC indique le nom du fichier source et le numéro de ligne où l'erreur est apparente. 
+
+Q 04: Comment GCC est-il bon pour trouver des erreurs dans les 
+programmes ?  
+
+Réponse : GCC signale les erreurs avec le nom du fichier source et le numéro de ligne où le problème est apparent.

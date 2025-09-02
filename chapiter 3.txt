@@ -1,0 +1,112 @@
+Exercices 
+Section 1.1 
+1. Créez et exécutez, le célèbre programme "hello, world" de Kernighan et Ritchie : 
+#include <stdio.h> 
+int main(void) 
+{ 
+printf("hello, world\n"); 
+return 0; 
+} 
+Question : Obtenez-vous un message d'avertissement du compilateur ? Si oui, que 
+faut-il faire pour le faire disparaître ? 
+
+solution : non 
+
+Section 1.2 
+2. Considérez le programme suivant : 
+#include <stdio.h> 
+int main(void) 
+{ 
+printf("Parkinson's Law:\nWork expands so as to "); 
+printf("fill the time\n"); 
+printf("available for its completion.\n"); 
+return 0; 
+} 
+Questions : 
+(a) Identifiez les directives et les instructions dans ce programme. 
+(b) Quelle est la sortie du programme ? 
+
+solution : a) afficher du texte
+
+           b) texte
+
+Section 1.4 
+3. Condensez le programme dweight.c en remplaçant les affectations de height, 
+length, et width par des initialisations et (2) en supprimant la variable weight, en 
+calculant plutôt (volume + 165) / 166 dans le dernier printf. 
+3. Écrivez un programme qui déclare plusieurs variables int et float — sans les 
+initialiser — puis affiche leurs valeurs. Y a-t-il un schéma dans les valeurs ? (Il n'y 
+en a généralement pas.) 
+/* Computes the dimensional weight of a 12"x10"x8" box */ 
+#include <stdio.h> 
+ 
+int main(void) { 
+int height, length, width, volume, weight; 
+ 
+height = 8; 
+length = 12; 
+width = 10; 
+     
+     volume = height * length * width;  
+     weight = (volume + 165) / 166; 
+     
+     printf("Dimensions: %dx%dx%d\n", length, width, height); 
+     printf("Volume (cubic inches): %d\n", volume); 
+  printf("Dimensional weight (pounds): %d\n", weight); 
+  return 0; 
+}
+
+solution : 
+
+#include <stdio.h> 
+ 
+int main(void) { 
+int height, width,; 
+float length ,volume,weight; 
+height = 3; 
+length = 22,5; 
+width = 20; 
+     
+     volume = height * length * width;  
+     weight = (volume + 165) / 166; 
+     
+     printf("Dimensions: %.2fx%dx%d\n", length, width, height); 
+     printf("Volume (cubic inches): %.2f\n", volume); 
+  printf("Dimensional weight (pounds): %.2f\n", weight); 
+  return 0; 
+}
+
+Section 1.7 
+5. Lesquels des éléments suivants ne sont pas des identifiants C légaux ? 
+(a) 100_bottles 
+(b) _100_bottles 
+(c) one__hundred__bottles 
+(d) bottles_by_the_hundred_ 
+
+solution : b , c, d 
+
+6. Pourquoi n'est-il pas judicieux pour un identifiant de contenir plus d'un trait de 
+soulignement adjacent (comme dans current___balance, par exemple) ? 
+
+solution :  
+
+7. Lequels des éléments suivants sont des mots-clés en C ? 
+(a) for 
+(b) If 
+(c) main 
+(d) printf 
+(e) while 
+
+solution : a,b,d,e
+
+8. Combien de jetons y a-t-il dans l'instruction suivante ? 
+answer=(3*q-p*p)/3; 
+
+solution : 7
+
+9. Insérez des espaces entre les jetons de l'exercice 8 pour rendre l'instruction plus 
+facile à lire. 
+
+solution : answer= ( 3*q - p*p ) / 3;
+
+10. Dans le programme dweight.c (Section 1.4), quels espaces sont essentiels ? 
