@@ -79,3 +79,23 @@ affiche la valeur du polynôme suivant :
 Indice : C n'a pas d'opérateur d'exponentiation, vous devrez donc multiplier x par 
 lui-même de manière répétée pour calculer les puissances de x. (Par exemple, x * x 
 * x est x au cube). 
+
+--------------------------------------------------------------------------------------------------------
+exercice 8
+
+// Online C compiler to run C program online
+#include <stdio.h>
+
+int main() {
+   float montant = 20000 ,taux = 6, paiment = 386.66;
+   float sold = montant;
+   int i=0;
+   while(sold>0){
+       sold = (sold - paiment) + ((sold*taux)/100)/12;
+       printf("Solde restant après paiement le mois numbre %d : %.2f\n",i+1,sold);
+       i++;
+   }
+   
+
+    return 0;
+}
