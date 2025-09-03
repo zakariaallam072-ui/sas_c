@@ -1,0 +1,81 @@
+1. Écrivez un programme qui utilise printf pour afficher l'image suivante à l'écran : 
+
+solution :
+
+#include <stdio.h>
+int main(){
+  printf("\t\t\t\t*\n");
+   printf("\t\t\t   *\n");
+    printf("\t\t\t  *\n");
+     printf("\t\t *   *\n");
+     printf("\t\t  * * \n");
+     printf("\t\t   * \n");
+     
+    return 0;
+}
+-------------------------------------------------------------------------------------------------
+
+2. Écrivez un programme qui calcule le volume d'une sphère de 10 mètres de rayon, 
+en utilisant la formule v = 4/3πr3 . Écrivez la fraction 4/3 comme 4.0f/3.0f. 
+(Essayez de l'écrire comme 4/3. Que se passe-t-il ?) 
+Indice : C n'a pas d'opérateur d'exponentiation, vous devrez donc multiplier r par 
+lui-même deux fois pour calculer r3. 
+
+solution : 
+
+#include <stdio.h>
+int main(){
+ int r =10;
+float v ;
+const pi = 3.14;
+v = (3/4) * pi * (r**3);
+printf("volume = %.2f",r);
+     
+    return 0;
+}
+
+------------------------------------------------------------------------------------------------------
+
+3. Modifiez le programme du projet 2 pour qu'il demande à l'utilisateur d'entrer le rayon 
+de la sphère. 
+
+#include <stdio.h>
+int main(){
+ int r ;
+ printf(" entrer le rayon : ");
+ scanf("%d",&r);
+float v ;
+const pi = 3.14;
+v = (3/4) * pi * (r**3);
+printf("volume = %.2f",r);
+     
+    return 0;
+}
+
+-------------------------------------------------------------------------------------------------------
+
+4. Écrivez un programme qui demande à l'utilisateur d'entrer un montant en dollars et 
+en cents, puis affiche le montant avec une taxe de 5% ajoutée : 
+Entrez un montant : 100.00 
+Avec taxe ajoutée : $105.00 
+
+#include <stdio.h>
+int main(){
+ int montent ,tax ,montent_tax;
+ printf(" entrer le montant en dollars : ");
+ scanf("%d",&montent);
+tax = (montent*5)/100;
+montent_tax = montent + tax;
+printf(" montant avec tax : %d",montent_tax);
+
+     
+    return 0;
+}
+
+-------------------------------------------------------------------------------------------------------
+5. Écrivez un programme qui demande à l'utilisateur d'entrer une valeur pour x, puis 
+affiche la valeur du polynôme suivant : 
+3x5+2x4–5x3–x2+7x–6 
+Indice : C n'a pas d'opérateur d'exponentiation, vous devrez donc multiplier x par 
+lui-même de manière répétée pour calculer les puissances de x. (Par exemple, x * x 
+* x est x au cube). 
